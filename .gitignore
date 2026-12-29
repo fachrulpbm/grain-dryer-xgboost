@@ -1,0 +1,9 @@
+# Large synthetic data: published on Zenodo, regenerate with src/01_generate_data.py
+data/sessions_5s.csv.gz
+# Secrets and local files
+.env
+*.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Session-based evaluation of XGBoost and Linear Regression for estimating the remaining paddy drying time from simulated sensor data: code and synthetic dataset"
+authors:
+  - family-names: Muhamad
+    given-names: Fachrul Pralienka Bani
+    affiliation: Politeknik Negeri Indramayu
+  - family-names: Himawan
+    given-names: Salamet Nur
+    affiliation: Politeknik Negeri Indramayu
+  - family-names: Sohiburoyyan
+    given-names: Robieth
+    affiliation: Politeknik Negeri Indramayu
+  - family-names: Azzahra
+    given-names: Vira Nur
+    affiliation: Politeknik Negeri Indramayu
+version: 1.0.0
+license: MIT
