@@ -1,4 +1,4 @@
-# grain-dryer-xgboost-evaluation
+# grain-dryer-xgboost
 
 Code and synthetic data for the article *"Session-Based Evaluation of XGBoost and Linear Regression for Estimating the Remaining Paddy Drying Time from Simulated Sensor Data"*.
 
